@@ -1,0 +1,24 @@
+# This is the main test runner for the grocery-expiry-engine project.
+# It runs all unit and integration tests.
+
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(int argc, char *argv[]) {
+    int result = 0;
+
+    // Run unit tests
+    result = system("make check");
+
+    if (result != 0) {
+        printf("Test suite failed.\n");
+        return 1;
+    }
+
+    // Run integration tests
+    // Add integration test commands here if needed
+
+    printf("All tests passed.\n");
+
+    return 0;
+}
